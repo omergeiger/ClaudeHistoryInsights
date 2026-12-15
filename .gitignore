@@ -1,0 +1,33 @@
+# Export data batches - personal data, re-downloadable from Anthropic (folder tracked via .gitkeep)
+data/*
+!data/.gitkeep
+
+# Personal analysis derived from the export (folder tracked via .gitkeep)
+docs/User-specific/*
+!docs/User-specific/.gitkeep
+
+# Local viewer config (contains account-specific batch dir path; use config.example.toml as template)
+viewer/config.toml
+
+# Personal theme rules for scripts/themes.py (use scripts/themes.example.toml as template)
+scripts/themes.toml
+
+# Generated script outputs - derived from personal data; regenerate locally with scripts
+scripts/outputs/**
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Editors and local tool settings
+.idea/
+.vscode/
+.claude/settings.local.json
+
+# macOS
+.DS_Store
+
+# Outputs generated from the mock data by examples/try_mock.sh
+examples/outputs/

@@ -1,0 +1,355 @@
+[
+  {
+    "uuid": "1a2b3c4d-0000-4000-8000-000000000001",
+    "name": "Plant watering reminder app",
+    "summary": "The user sketches a small app that reminds them to water houseplants based on species and season.",
+    "created_at": "2026-01-06T19:12:00Z",
+    "updated_at": "2026-01-06T19:20:40Z",
+    "account": {
+      "uuid": "00000000-0000-4000-8000-0000000000aa"
+    },
+    "chat_messages": [
+      {
+        "uuid": "1a2b0101-0000-4000-8000-000000000101",
+        "text": "I keep forgetting to water my plants. Could I build a tiny app that pings me per plant, based on the species and the season?",
+        "content": [
+          {
+            "type": "text",
+            "text": "I keep forgetting to water my plants. Could I build a tiny app that pings me per plant, based on the species and the season?"
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-01-06T19:12:00Z",
+        "updated_at": "2026-01-06T19:12:00Z",
+        "attachments": [],
+        "files": [
+          {
+            "file_name": "plants.csv"
+          }
+        ],
+        "parent_message_uuid": null
+      },
+      {
+        "uuid": "1a2b0102-0000-4000-8000-000000000102",
+        "text": "Yes. A simple version: a table of plants with a base interval in days, a seasonal multiplier, and a daily job that sends a reminder when a plant is due. Let me check typical intervals.",
+        "content": [
+          {
+            "type": "thinking",
+            "thinking": "Keep it small: CSV in, one scheduler, one notification channel."
+          },
+          {
+            "type": "tool_use",
+            "name": "web_search",
+            "input": {
+              "query": "houseplant watering interval by species"
+            }
+          },
+          {
+            "type": "tool_result",
+            "name": "web_search",
+            "content": [
+              {
+                "type": "text",
+                "text": "Succulents: 14-21 days. Ferns: 3-5 days. Pothos: 7-10 days."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Yes. A simple version: a table of plants with a base interval in days, a seasonal multiplier, and a daily job that sends a reminder when a plant is due. Let me check typical intervals."
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-01-06T19:12:30Z",
+        "updated_at": "2026-01-06T19:12:30Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      },
+      {
+        "uuid": "1a2b0103-0000-4000-8000-000000000103",
+        "text": "Let's call it PlantPing. Start with a CSV and email reminders.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Let's call it PlantPing. Start with a CSV and email reminders."
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-01-06T19:20:00Z",
+        "updated_at": "2026-01-06T19:20:00Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      },
+      {
+        "uuid": "1a2b0104-0000-4000-8000-000000000104",
+        "text": "PlantPing v0: read plants.csv, compute the next due date per plant, email a digest each morning. I can draft the script next.",
+        "content": [
+          {
+            "type": "text",
+            "text": "PlantPing v0: read plants.csv, compute the next due date per plant, email a digest each morning. I can draft the script next."
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-01-06T19:20:40Z",
+        "updated_at": "2026-01-06T19:20:40Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      }
+    ]
+  },
+  {
+    "uuid": "5e6f7a8b-0000-4000-8000-000000000002",
+    "name": "Sourdough hydration math",
+    "summary": "Working out flour and water amounts for a 75% hydration loaf.",
+    "created_at": "2026-01-18T08:40:00Z",
+    "updated_at": "2026-01-18T08:40:20Z",
+    "account": {
+      "uuid": "00000000-0000-4000-8000-0000000000aa"
+    },
+    "chat_messages": [
+      {
+        "uuid": "5e6f0201-0000-4000-8000-000000000201",
+        "text": "For a 75% hydration loaf with 500 g flour, how much water and starter?",
+        "content": [
+          {
+            "type": "text",
+            "text": "For a 75% hydration loaf with 500 g flour, how much water and starter?"
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-01-18T08:40:00Z",
+        "updated_at": "2026-01-18T08:40:00Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      },
+      {
+        "uuid": "5e6f0202-0000-4000-8000-000000000202",
+        "text": "Water is 75% of flour: 375 g. A common starter amount is 20%: 100 g of 100% hydration starter, which adds 50 g flour and 50 g water, so reduce the added water slightly if you want exactly 75% overall.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Water is 75% of flour: 375 g. A common starter amount is 20%: 100 g of 100% hydration starter, which adds 50 g flour and 50 g water, so reduce the added water slightly if you want exactly 75% overall."
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-01-18T08:40:20Z",
+        "updated_at": "2026-01-18T08:40:20Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      }
+    ]
+  },
+  {
+    "uuid": "9c0d1e2f-0000-4000-8000-000000000003",
+    "name": "Weekend trip budget tool",
+    "summary": "The user wants a small tool that splits shared trip costs between friends.",
+    "created_at": "2026-02-03T21:05:00Z",
+    "updated_at": "2026-02-03T21:15:30Z",
+    "account": {
+      "uuid": "00000000-0000-4000-8000-0000000000aa"
+    },
+    "chat_messages": [
+      {
+        "uuid": "9c0d0301-0000-4000-8000-000000000301",
+        "text": "Every trip with friends ends with a messy spreadsheet. I want a small web tool where everyone logs expenses and it tells us who owes whom.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Every trip with friends ends with a messy spreadsheet. I want a small web tool where everyone logs expenses and it tells us who owes whom."
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-02-03T21:05:00Z",
+        "updated_at": "2026-02-03T21:05:00Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      },
+      {
+        "uuid": "9c0d0302-0000-4000-8000-000000000302",
+        "text": "That's a classic settle-up problem. Store expenses with payer and participants, compute each person's net balance, then greedily match debtors to creditors to minimise transfers.",
+        "content": [
+          {
+            "type": "thinking",
+            "thinking": "Greedy matching is good enough for small groups."
+          },
+          {
+            "type": "text",
+            "text": "That's a classic settle-up problem. Store expenses with payer and participants, compute each person's net balance, then greedily match debtors to creditors to minimise transfers."
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-02-03T21:05:40Z",
+        "updated_at": "2026-02-03T21:05:40Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      },
+      {
+        "uuid": "9c0d0303-0000-4000-8000-000000000303",
+        "text": "Call it TripBudget. Single page, no accounts.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Call it TripBudget. Single page, no accounts."
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-02-03T21:15:00Z",
+        "updated_at": "2026-02-03T21:15:00Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      },
+      {
+        "uuid": "9c0d0304-0000-4000-8000-000000000304",
+        "text": "TripBudget: one page, local storage, a share link with the data encoded in the URL.",
+        "content": [
+          {
+            "type": "text",
+            "text": "TripBudget: one page, local storage, a share link with the data encoded in the URL."
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-02-03T21:15:30Z",
+        "updated_at": "2026-02-03T21:15:30Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      }
+    ]
+  },
+  {
+    "uuid": "3f4a5b6c-0000-4000-8000-000000000004",
+    "name": "Explain Python decorators",
+    "summary": "A short explanation of Python decorators with an example.",
+    "created_at": "2026-02-20T12:30:00Z",
+    "updated_at": "2026-02-20T12:30:25Z",
+    "account": {
+      "uuid": "00000000-0000-4000-8000-0000000000aa"
+    },
+    "chat_messages": [
+      {
+        "uuid": "3f4a0401-0000-4000-8000-000000000401",
+        "text": "Explain Python decorators like I'm new to them.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Explain Python decorators like I'm new to them."
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-02-20T12:30:00Z",
+        "updated_at": "2026-02-20T12:30:00Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      },
+      {
+        "uuid": "3f4a0402-0000-4000-8000-000000000402",
+        "text": "A decorator is a function that takes a function and returns a new one. `@timer` above `def f()` is shorthand for `f = timer(f)`.",
+        "content": [
+          {
+            "type": "thinking",
+            "thinking": "Start with the shorthand, then show a timer example."
+          },
+          {
+            "type": "text",
+            "text": "A decorator is a function that takes a function and returns a new one. `@timer` above `def f()` is shorthand for `f = timer(f)`."
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-02-20T12:30:25Z",
+        "updated_at": "2026-02-20T12:30:25Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      }
+    ]
+  },
+  {
+    "uuid": "7d8e9f0a-0000-4000-8000-000000000005",
+    "name": "Board game night scheduler",
+    "summary": "Ideas for a small bot that finds a date that works for a board game group.",
+    "created_at": "2026-03-11T17:45:00Z",
+    "updated_at": "2026-03-11T17:50:20Z",
+    "account": {
+      "uuid": "00000000-0000-4000-8000-0000000000aa"
+    },
+    "chat_messages": [
+      {
+        "uuid": "7d8e0501-0000-4000-8000-000000000501",
+        "text": "Our board game group spends days picking a date. Could a small chat bot collect availability and propose the best evening?",
+        "content": [
+          {
+            "type": "text",
+            "text": "Our board game group spends days picking a date. Could a small chat bot collect availability and propose the best evening?"
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-03-11T17:45:00Z",
+        "updated_at": "2026-03-11T17:45:00Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      },
+      {
+        "uuid": "7d8e0502-0000-4000-8000-000000000502",
+        "text": "Yes: the bot posts a poll with the next two weeks of evenings, tallies votes, and announces the date with the most players once a deadline passes.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Yes: the bot posts a poll with the next two weeks of evenings, tallies votes, and announces the date with the most players once a deadline passes."
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-03-11T17:46:00Z",
+        "updated_at": "2026-03-11T17:46:00Z",
+        "attachments": [],
+        "files": [
+          {
+            "file_name": "availability.png"
+          }
+        ],
+        "parent_message_uuid": null
+      },
+      {
+        "uuid": "7d8e0503-0000-4000-8000-000000000503",
+        "text": "Nice. I'll prototype it as GameNight.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Nice. I'll prototype it as GameNight."
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-03-11T17:50:00Z",
+        "updated_at": "2026-03-11T17:50:00Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      },
+      {
+        "uuid": "7d8e0504-0000-4000-8000-000000000504",
+        "text": "Good name. Start with a poll command and a deadline job.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Good name. Start with a poll command and a deadline job."
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-03-11T17:50:20Z",
+        "updated_at": "2026-03-11T17:50:20Z",
+        "attachments": [],
+        "files": [],
+        "parent_message_uuid": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+{"type": "user", "sessionId": "00000000-0000-4000-8000-00000000c003", "timestamp": "2026-02-05T20:10:00Z", "message": {"role": "user", "content": "Implement the who-owes-whom calculation with tests."}}
+{"type": "assistant", "sessionId": "00000000-0000-4000-8000-00000000c003", "timestamp": "2026-02-05T20:10:30Z", "message": {"role": "assistant", "content": [{"type": "thinking", "thinking": "Net balances, then greedy matching."}, {"type": "text", "text": "Implemented settle() with net balances and greedy matching, plus three tests. All pass."}]}}
+{"type": "ai-title", "sessionId": "00000000-0000-4000-8000-00000000c003", "title": "Settle-up algorithm"}

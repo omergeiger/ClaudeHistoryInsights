@@ -1,0 +1,3 @@
+{"type": "user", "sessionId": "00000000-0000-4000-8000-00000000c002", "timestamp": "2026-01-12T07:30:00Z", "message": {"role": "user", "content": "Send the due list as a morning email digest."}}
+{"type": "assistant", "sessionId": "00000000-0000-4000-8000-00000000c002", "timestamp": "2026-01-12T07:30:30Z", "message": {"role": "assistant", "content": [{"type": "text", "text": "Added a `--email` flag that formats the list and sends it via SMTP settings from environment variables."}]}}
+{"type": "ai-title", "sessionId": "00000000-0000-4000-8000-00000000c002", "title": "Add email digest"}

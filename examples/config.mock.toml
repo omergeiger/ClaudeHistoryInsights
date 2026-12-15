@@ -1,0 +1,15 @@
+# Viewer config for the fictional mock data in examples/.
+# Used by examples/try_mock.sh via VIEWER_CONFIG; your own viewer/config.toml is not touched.
+# Paths are relative to viewer/.
+
+[data]
+batch_dir = "../examples/mock-export/data-00000000-0000-4000-8000-000000000000-batch-0000"
+
+[outputs]
+chat_stats       = "../examples/outputs/ClaudeChat_stats.json"
+cc_stats         = "../examples/outputs/ClaudeCode_stats.json"
+initiative_ideas = "../examples/initiative_ideas.json"
+themes           = "../examples/outputs/themes.md"
+
+[display]
+timezone = "UTC"

@@ -1,0 +1,30 @@
+# Theme rules for scripts/themes.py.
+# Copy to scripts/themes.toml (gitignored) and replace the examples with your own.
+# The examples below match the fictional mock data in examples/.
+#
+# Each [[themes]] entry groups items under one heading:
+#   chats      - Chat initiatives, by conversation ID prefix (conv_id in
+#                initiative_ideas.json). Any prefix length works; 8 chars is usual.
+#                "label" is optional and replaces the extracted title.
+#   code_paths - Claude Code projects, by path as shown in
+#                scripts/outputs/ClaudeCode/ClaudeCode_stats.json ("path").
+#                "~" is expanded.
+
+# Skip Claude Code project folders whose name contains any of these strings
+# (for example folders created by background agents).
+skip_project_dirs = []
+
+[[themes]]
+name = "Home & Garden"
+chats = [
+  { id = "1a2b3c4d", label = "Plant watering reminders" },
+]
+code_paths = ["/home/demo/projects/plantping"]
+
+[[themes]]
+name = "Friends & Social"
+chats = [
+  { id = "9c0d1e2f" },
+  { id = "7d8e9f0a", label = "Game night scheduler" },
+]
+code_paths = ["/home/demo/projects/tripbudget"]

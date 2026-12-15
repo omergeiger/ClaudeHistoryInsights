@@ -1,0 +1,22 @@
+{
+  "uuid": "00000000-0000-4000-8000-0000000000b1",
+  "name": "Home Garden",
+  "description": "Notes and questions about a small balcony garden.",
+  "is_private": true,
+  "is_starter_project": false,
+  "prompt_template": "You are a friendly gardening helper. Keep answers short and practical.",
+  "created_at": "2026-01-05T10:00:00Z",
+  "updated_at": "2026-03-01T10:00:00Z",
+  "creator": {
+    "uuid": "00000000-0000-4000-8000-0000000000aa",
+    "full_name": "Alex Example"
+  },
+  "docs": [
+    {
+      "uuid": "00000000-0000-4000-8000-000000000901",
+      "filename": "balcony-plants.md",
+      "content": "# Balcony plants\n\n- Basil (south rail)\n- Pothos (indoor shelf)\n- Aloe (window)",
+      "created_at": "2026-01-05T10:05:00Z"
+    }
+  ]
+}

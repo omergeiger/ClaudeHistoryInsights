@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-03-15T09:00:00+00:00",
+  "export_dir": "data-00000000-0000-4000-8000-000000000000-batch-0000",
+  "total": 3,
+  "initiatives": [
+    {
+      "id": 1,
+      "title": "PlantPing",
+      "description": "Per-plant watering reminders by species and season",
+      "conv_id": "1a2b3c4d-0000-4000-8000-000000000001",
+      "msg_id": "1a2b0101-0000-4000-8000-000000000101"
+    },
+    {
+      "id": 2,
+      "title": "TripBudget",
+      "description": "Single-page tool that settles shared trip expenses",
+      "conv_id": "9c0d1e2f-0000-4000-8000-000000000003",
+      "msg_id": "9c0d0301-0000-4000-8000-000000000301"
+    },
+    {
+      "id": 3,
+      "title": "GameNight",
+      "description": "Chat bot that picks the best evening for a game group",
+      "conv_id": "7d8e9f0a-0000-4000-8000-000000000005",
+      "msg_id": "7d8e0501-0000-4000-8000-000000000501"
+    }
+  ]
+}

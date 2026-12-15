@@ -1,0 +1,16 @@
+[data]
+# Path (relative to viewer/) to your Anthropic export directory.
+# Copy this file to config.toml and set the correct batch directory name.
+batch_dir = "../data/data-<batch-id>"
+
+[outputs]
+# Paths (relative to viewer/) to generated script output files.
+chat_stats       = "../scripts/outputs/ClaudeChat/ClaudeChat_stats.json"
+cc_stats         = "../scripts/outputs/ClaudeCode/ClaudeCode_stats.json"
+initiative_ideas = "../scripts/outputs/ClaudeChat/initiative_ideas.json"
+themes           = "../docs/User-specific/themes.md"
+
+[display]
+# IANA timezone used by the stats scripts for dates and hours (e.g. "Europe/Paris").
+# Default: UTC.
+timezone = "UTC"
