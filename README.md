@@ -4,7 +4,7 @@ Explore your own Claude history in one local app: your claude.ai conversations (
 
 For heavy Claude users who want to see how they actually use it: activity stats, every conversation and session in full, your Claude Memory, and an LLM-extracted list of the project ideas you discussed along the way. Everything runs on your machine; your data stays in gitignored folders.
 
-**Status:** Prototype.
+**Status:** Prototype. Tested on a claude.ai export from June 2026; later exports may differ.
 
 All screenshots below come from the bundled fictional mock data.
 
